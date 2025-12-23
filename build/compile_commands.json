@@ -1,0 +1,344 @@
+[
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -O3 -DNDEBUG -std=gnu++17 -o lib/ecs/CMakeFiles/ecs.dir/src/ComponentManager.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/src/ComponentManager.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/src/ComponentManager.cpp",
+  "output": "lib/ecs/CMakeFiles/ecs.dir/src/ComponentManager.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -O3 -DNDEBUG -std=gnu++17 -o lib/ecs/CMakeFiles/ecs.dir/src/Entity.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/src/Entity.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/src/Entity.cpp",
+  "output": "lib/ecs/CMakeFiles/ecs.dir/src/Entity.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -O3 -DNDEBUG -std=gnu++17 -o lib/ecs/CMakeFiles/ecs.dir/src/EntityManager.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/src/EntityManager.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/src/EntityManager.cpp",
+  "output": "lib/ecs/CMakeFiles/ecs.dir/src/EntityManager.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -O3 -DNDEBUG -std=gnu++17 -o lib/ecs/CMakeFiles/ecs.dir/src/SystemManager.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/src/SystemManager.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/src/SystemManager.cpp",
+  "output": "lib/ecs/CMakeFiles/ecs.dir/src/SystemManager.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -O3 -DNDEBUG -std=gnu++17 -o lib/ecs/CMakeFiles/ecs.dir/src/World.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/src/World.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/src/World.cpp",
+  "output": "lib/ecs/CMakeFiles/ecs.dir/src/World.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -O3 -DNDEBUG -std=gnu++17 -o lib/packetmanager/CMakeFiles/packetmanager.dir/src/packetManager.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/src/packetManager.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/src/packetManager.cpp",
+  "output": "lib/packetmanager/CMakeFiles/packetmanager.dir/src/packetManager.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/mapparser/include -O3 -DNDEBUG -std=gnu++17 -o lib/mapparser/CMakeFiles/mapparser.dir/src/mapparser.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/mapparser/src/mapparser.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/mapparser/src/mapparser.cpp",
+  "output": "lib/mapparser/CMakeFiles/mapparser.dir/src/mapparser.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -O3 -DNDEBUG -std=gnu++17 -o lib/packethandler/CMakeFiles/packethandler.dir/src/packethandler.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/src/packethandler.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/src/packethandler.cpp",
+  "output": "lib/packethandler/CMakeFiles/packethandler.dir/src/packethandler.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -O3 -DNDEBUG -std=gnu++17 -o server/CMakeFiles/server.dir/src/controllers/RoomController.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/src/controllers/RoomController.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/src/controllers/RoomController.cpp",
+  "output": "server/CMakeFiles/server.dir/src/controllers/RoomController.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -O3 -DNDEBUG -std=gnu++17 -o server/CMakeFiles/server.dir/src/main.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/src/main.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/src/main.cpp",
+  "output": "server/CMakeFiles/server.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -O3 -DNDEBUG -std=gnu++17 -o server/CMakeFiles/server.dir/src/network/senders.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/src/network/senders.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/src/network/senders.cpp",
+  "output": "server/CMakeFiles/server.dir/src/network/senders.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -O3 -DNDEBUG -std=gnu++17 -o server/CMakeFiles/server.dir/src/network/socket_setup.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/src/network/socket_setup.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/src/network/socket_setup.cpp",
+  "output": "server/CMakeFiles/server.dir/src/network/socket_setup.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -O3 -DNDEBUG -std=gnu++17 -o server/CMakeFiles/server.dir/src/services/PlayerService.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/src/services/PlayerService.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/src/services/PlayerService.cpp",
+  "output": "server/CMakeFiles/server.dir/src/services/PlayerService.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -O3 -DNDEBUG -std=gnu++17 -o server/CMakeFiles/server.dir/src/services/RoomService.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/src/services/RoomService.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/src/services/RoomService.cpp",
+  "output": "server/CMakeFiles/server.dir/src/services/RoomService.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -O3 -DNDEBUG -std=gnu++17 -o server/CMakeFiles/server.dir/src/systems/AssistantSystem.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/src/systems/AssistantSystem.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/src/systems/AssistantSystem.cpp",
+  "output": "server/CMakeFiles/server.dir/src/systems/AssistantSystem.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -O3 -DNDEBUG -std=gnu++17 -o server/CMakeFiles/server.dir/src/systems/EnemyAISystem.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/src/systems/EnemyAISystem.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/src/systems/EnemyAISystem.cpp",
+  "output": "server/CMakeFiles/server.dir/src/systems/EnemyAISystem.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -O3 -DNDEBUG -std=gnu++17 -o server/CMakeFiles/server.dir/src/systems/ServerCollisionSystem.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/src/systems/ServerCollisionSystem.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/src/systems/ServerCollisionSystem.cpp",
+  "output": "server/CMakeFiles/server.dir/src/systems/ServerCollisionSystem.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -O3 -DNDEBUG -std=gnu++17 -o server/CMakeFiles/server.dir/src/systems/ServerEnemySystem.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/src/systems/ServerEnemySystem.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/src/systems/ServerEnemySystem.cpp",
+  "output": "server/CMakeFiles/server.dir/src/systems/ServerEnemySystem.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -O3 -DNDEBUG -std=gnu++17 -o server/CMakeFiles/server.dir/src/tools/get_timestamp.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/src/tools/get_timestamp.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/src/tools/get_timestamp.cpp",
+  "output": "server/CMakeFiles/server.dir/src/tools/get_timestamp.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -O3 -DNDEBUG -std=gnu++17 -o server/CMakeFiles/server.dir/src/tools/ip_to_string.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/src/tools/ip_to_string.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/server/src/tools/ip_to_string.cpp",
+  "output": "server/CMakeFiles/server.dir/src/tools/ip_to_string.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -O3 -DNDEBUG -std=gnu++17 -o client/CMakeFiles/client.dir/main.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/main.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/main.cpp",
+  "output": "client/CMakeFiles/client.dir/main.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -O3 -DNDEBUG -std=gnu++17 -o client/CMakeFiles/client.dir/src/gui/Accessibility.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/Accessibility.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/Accessibility.cpp",
+  "output": "client/CMakeFiles/client.dir/src/gui/Accessibility.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -O3 -DNDEBUG -std=gnu++17 -o client/CMakeFiles/client.dir/src/gui/AudioFactory.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/AudioFactory.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/AudioFactory.cpp",
+  "output": "client/CMakeFiles/client.dir/src/gui/AudioFactory.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -O3 -DNDEBUG -std=gnu++17 -o client/CMakeFiles/client.dir/src/gui/EntityFactory.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/EntityFactory.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/EntityFactory.cpp",
+  "output": "client/CMakeFiles/client.dir/src/gui/EntityFactory.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -O3 -DNDEBUG -std=gnu++17 -o client/CMakeFiles/client.dir/src/gui/FontManager.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/FontManager.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/FontManager.cpp",
+  "output": "client/CMakeFiles/client.dir/src/gui/FontManager.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -O3 -DNDEBUG -std=gnu++17 -o client/CMakeFiles/client.dir/src/gui/GUIHelper.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/GUIHelper.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/GUIHelper.cpp",
+  "output": "client/CMakeFiles/client.dir/src/gui/GUIHelper.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -O3 -DNDEBUG -std=gnu++17 -o client/CMakeFiles/client.dir/src/gui/GameLogicSystems.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/GameLogicSystems.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/GameLogicSystems.cpp",
+  "output": "client/CMakeFiles/client.dir/src/gui/GameLogicSystems.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -O3 -DNDEBUG -std=gnu++17 -o client/CMakeFiles/client.dir/src/gui/GameRenderer.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/GameRenderer.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/GameRenderer.cpp",
+  "output": "client/CMakeFiles/client.dir/src/gui/GameRenderer.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -O3 -DNDEBUG -std=gnu++17 -o client/CMakeFiles/client.dir/src/gui/GameState.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/GameState.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/GameState.cpp",
+  "output": "client/CMakeFiles/client.dir/src/gui/GameState.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -O3 -DNDEBUG -std=gnu++17 -o client/CMakeFiles/client.dir/src/gui/HighscoreManager.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/HighscoreManager.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/HighscoreManager.cpp",
+  "output": "client/CMakeFiles/client.dir/src/gui/HighscoreManager.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -O3 -DNDEBUG -std=gnu++17 -o client/CMakeFiles/client.dir/src/gui/HighscoresState.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/HighscoresState.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/HighscoresState.cpp",
+  "output": "client/CMakeFiles/client.dir/src/gui/HighscoresState.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -O3 -DNDEBUG -std=gnu++17 -o client/CMakeFiles/client.dir/src/gui/InputHandler.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/InputHandler.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/InputHandler.cpp",
+  "output": "client/CMakeFiles/client.dir/src/gui/InputHandler.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -O3 -DNDEBUG -std=gnu++17 -o client/CMakeFiles/client.dir/src/gui/KeyToString.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/KeyToString.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/KeyToString.cpp",
+  "output": "client/CMakeFiles/client.dir/src/gui/KeyToString.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -O3 -DNDEBUG -std=gnu++17 -o client/CMakeFiles/client.dir/src/gui/MainMenuState.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/MainMenuState.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/MainMenuState.cpp",
+  "output": "client/CMakeFiles/client.dir/src/gui/MainMenuState.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -O3 -DNDEBUG -std=gnu++17 -o client/CMakeFiles/client.dir/src/gui/MusicManager.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/MusicManager.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/MusicManager.cpp",
+  "output": "client/CMakeFiles/client.dir/src/gui/MusicManager.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -O3 -DNDEBUG -std=gnu++17 -o client/CMakeFiles/client.dir/src/gui/ParallaxSystem.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/ParallaxSystem.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/ParallaxSystem.cpp",
+  "output": "client/CMakeFiles/client.dir/src/gui/ParallaxSystem.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -O3 -DNDEBUG -std=gnu++17 -o client/CMakeFiles/client.dir/src/gui/PrivateServerLobbyState.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/PrivateServerLobbyState.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/PrivateServerLobbyState.cpp",
+  "output": "client/CMakeFiles/client.dir/src/gui/PrivateServerLobbyState.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -O3 -DNDEBUG -std=gnu++17 -o client/CMakeFiles/client.dir/src/gui/PrivateServerState.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/PrivateServerState.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/PrivateServerState.cpp",
+  "output": "client/CMakeFiles/client.dir/src/gui/PrivateServerState.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -O3 -DNDEBUG -std=gnu++17 -o client/CMakeFiles/client.dir/src/gui/PublicServerState.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/PublicServerState.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/PublicServerState.cpp",
+  "output": "client/CMakeFiles/client.dir/src/gui/PublicServerState.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -O3 -DNDEBUG -std=gnu++17 -o client/CMakeFiles/client.dir/src/gui/SettingsConfig.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/SettingsConfig.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/SettingsConfig.cpp",
+  "output": "client/CMakeFiles/client.dir/src/gui/SettingsConfig.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -O3 -DNDEBUG -std=gnu++17 -o client/CMakeFiles/client.dir/src/gui/SettingsState.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/SettingsState.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/SettingsState.cpp",
+  "output": "client/CMakeFiles/client.dir/src/gui/SettingsState.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -O3 -DNDEBUG -std=gnu++17 -o client/CMakeFiles/client.dir/src/gui/SoundManager.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/SoundManager.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/SoundManager.cpp",
+  "output": "client/CMakeFiles/client.dir/src/gui/SoundManager.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -O3 -DNDEBUG -std=gnu++17 -o client/CMakeFiles/client.dir/src/gui/StateManager.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/StateManager.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/StateManager.cpp",
+  "output": "client/CMakeFiles/client.dir/src/gui/StateManager.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -O3 -DNDEBUG -std=gnu++17 -o client/CMakeFiles/client.dir/src/gui/TextureCache.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/TextureCache.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/TextureCache.cpp",
+  "output": "client/CMakeFiles/client.dir/src/gui/TextureCache.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -O3 -DNDEBUG -std=gnu++17 -o client/CMakeFiles/client.dir/src/gui/VesselSelectionState.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/VesselSelectionState.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/gui/VesselSelectionState.cpp",
+  "output": "client/CMakeFiles/client.dir/src/gui/VesselSelectionState.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -O3 -DNDEBUG -std=gnu++17 -o client/CMakeFiles/client.dir/src/network/controllers/controller_register.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/network/controllers/controller_register.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/network/controllers/controller_register.cpp",
+  "output": "client/CMakeFiles/client.dir/src/network/controllers/controller_register.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -O3 -DNDEBUG -std=gnu++17 -o client/CMakeFiles/client.dir/src/network/controllers/game_controller.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/network/controllers/game_controller.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/network/controllers/game_controller.cpp",
+  "output": "client/CMakeFiles/client.dir/src/network/controllers/game_controller.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -O3 -DNDEBUG -std=gnu++17 -o client/CMakeFiles/client.dir/src/network/network.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/network/network.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/network/network.cpp",
+  "output": "client/CMakeFiles/client.dir/src/network/network.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/.. -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -O3 -DNDEBUG -std=gnu++17 -o client/CMakeFiles/client.dir/src/network/senders.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/network/senders.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/client/src/network/senders.cpp",
+  "output": "client/CMakeFiles/client.dir/src/network/senders.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -O3 -DNDEBUG -std=gnu++17 -o tests/CMakeFiles/test_ecs.dir/test_ecs.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/tests/test_ecs.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/tests/test_ecs.cpp",
+  "output": "tests/CMakeFiles/test_ecs.dir/test_ecs.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -O3 -DNDEBUG -std=gnu++17 -o tests/CMakeFiles/test_server.dir/test_server.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/tests/test_server.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/tests/test_server.cpp",
+  "output": "tests/CMakeFiles/test_server.dir/test_server.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -O3 -DNDEBUG -std=gnu++17 -o tests/CMakeFiles/test_client.dir/test_client.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/tests/test_client.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/tests/test_client.cpp",
+  "output": "tests/CMakeFiles/test_client.dir/test_client.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/ecs/include -O3 -DNDEBUG -std=gnu++17 -o tests/CMakeFiles/test_basic.dir/test_basic.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/tests/test_basic.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/tests/test_basic.cpp",
+  "output": "tests/CMakeFiles/test_basic.dir/test_basic.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -O3 -DNDEBUG -std=gnu++17 -o tests/CMakeFiles/test_packetmanager.dir/packetmanager/test_packetmanager.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/tests/packetmanager/test_packetmanager.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/tests/packetmanager/test_packetmanager.cpp",
+  "output": "tests/CMakeFiles/test_packetmanager.dir/packetmanager/test_packetmanager.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packethandler/../packetmanager/include -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/common/packets -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/packetmanager/include -O3 -DNDEBUG -std=gnu++17 -o tests/CMakeFiles/test_packethandler.dir/test_packethandler.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/tests/test_packethandler.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/tests/test_packethandler.cpp",
+  "output": "tests/CMakeFiles/test_packethandler.dir/test_packethandler.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/mapparser/include -O3 -DNDEBUG -std=gnu++17 -o tests/CMakeFiles/test_mapparser.dir/test_mapparser.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/tests/test_mapparser.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/tests/test_mapparser.cpp",
+  "output": "tests/CMakeFiles/test_mapparser.dir/test_mapparser.cpp.o"
+},
+{
+  "directory": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/build",
+  "command": "/usr/bin/c++ -I/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/lib/mapparser/include -O3 -DNDEBUG -std=gnu++17 -o examples/mapparser_demo/CMakeFiles/mapparser_demo.dir/main.cpp.o -c /home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/examples/mapparser_demo/main.cpp",
+  "file": "/home/exfintyng/3-YEAR/5-SEMESTER/G-CPP-500/rtype/examples/mapparser_demo/main.cpp",
+  "output": "examples/mapparser_demo/CMakeFiles/mapparser_demo.dir/main.cpp.o"
+}
+]

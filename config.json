@@ -1,0 +1,14 @@
+{
+  "keybinds": {
+    "up": 73,
+    "down": 74,
+    "left": 71,
+    "right": 72,
+    "shoot": 57
+  },
+  "network": {
+    "ip": "127.0.0.1",
+    "port": "4242"
+  },
+  "daltonism_mode": 0
+}
